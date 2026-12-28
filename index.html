@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Star Wars trivia game</title>
-<meta name="claude:search" content="A playable Star Wars trivia quiz game with over 1,000 multiple-choice questions on every film and many of the shows. The player picks a difficulty, one movie or all of them, a length and an optional clock, then answers for points and saves a score to a leaderboard. A small one-wheeled droid rolls across a desert at twin sunset as the game progresses. Fan quiz, pub quiz, four-option test.">
+<meta name="claude:search" content="A playable Star Wars trivia quiz game with over 1,000 multiple-choice questions on every film and many of the shows. The player picks a difficulty, one movie or all of them, a length and an optional clock, then answers for points and saves a score to a leaderboard. A picture round shows original drawings of ships, helmets, planets and lightsabers. A small one-wheeled droid rolls across a desert at twin sunset as the game progresses. Fan quiz, pub quiz, four-option test.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:wght@400;500;600;700&family=Saira+Extra+Condensed:wght@700&display=swap">
 <style>
@@ -63,6 +63,9 @@ small{font-size:14px;color:var(--soft)}
 .opts button.gone{opacity:.35}
 .opts button.right{background:var(--teal);color:#06302b}
 .opts button.wrong{background:var(--coral);color:var(--ink)}
+#pic{display:block;width:100%;border-radius:10px;margin-bottom:16px;background:var(--deep)}
+.haspic{display:grid;grid-template-columns:1fr 1fr;gap:0 20px;align-items:start}.haspic .opts{grid-template-columns:1fr}
+.rev li svg{float:right;width:120px;border-radius:6px;margin:0 0 6px 14px}.rev li{display:flow-root}
 .foot{display:flex;gap:14px 24px;align-items:center;justify-content:space-between;flex-wrap:wrap;min-height:54px}
 .foot p{flex:1 1 300px;max-width:62ch}
 .score{font:700 clamp(64px,13vw,104px)/.9 "Saira Extra Condensed",Impact,sans-serif;font-variant-numeric:tabular-nums}
@@ -87,7 +90,7 @@ details{margin-top:26px}summary{cursor:pointer;font-weight:600;min-height:44px;p
 #bnote{color:var(--soft);padding-top:8px}
 footer{padding-top:16px!important;text-align:center;padding:0 16px 18px}
 .playing .scene{height:clamp(150px,30vh,320px)}
-@media(max-width:600px){.scene{height:190px}.playing .scene{height:138px}.bot{width:56px}.home{width:120px}main{padding-top:18px}.opts{grid-template-columns:1fr;gap:8px}.opts button{min-height:52px}.two{grid-template-columns:1fr}.pick span{padding:6px 11px}.sum{grid-template-columns:1fr}.go{flex:1 1 auto}}
+@media(max-width:600px){.wide{display:none}.hud{column-gap:16px}.haspic{display:block}.haspic .opts{grid-template-columns:1fr 1fr}.haspic .opts button{display:grid;grid-template-columns:30px minmax(0,1fr);gap:2px 10px;padding:8px 10px}.haspic .opts em{grid-column:2;margin:0}#pic{width:auto;height:min(42vw,170px);aspect-ratio:16/9;margin:0 auto 12px}.playing:has(.haspic) .scene{height:96px}.scene{height:190px}.playing .scene{height:138px}.bot{width:56px}.home{width:120px}main{padding-top:18px}.opts{grid-template-columns:1fr;gap:8px}.opts button{min-height:52px}.two{grid-template-columns:1fr}.pick span{padding:6px 11px}.sum{grid-template-columns:1fr}.go{flex:1 1 auto}}
 @media(prefers-reduced-motion:reduce){*,.bot.happy svg{transition:none!important;animation:none!important}}
 </style></head><body>
 <div class="scene" aria-hidden="true">
@@ -126,7 +129,7 @@ footer{padding-top:16px!important;text-align:center;padding:0 16px 18px}
   <div class="clock" id="clock"><i id="bar"></i></div>
   <p id="film-tag"></p>
   <h2 class="q" id="q" tabindex="-1"></h2>
-  <div class="opts" id="opts"></div>
+  <div id="qa"><svg id="pic" viewBox="0 0 320 180" role="img" hidden></svg><div class="opts" id="opts"></div></div>
   <div class="foot"><p id="fact" role="status"></p><button class="plain" id="force" type="button">Use the Force: remove two</button><button class="go" id="next" type="button" hidden>Next question</button></div>
  </section>
  <section id="done" hidden>
@@ -142,6 +145,7 @@ footer{padding-top:16px!important;text-align:center;padding:0 16px 18px}
  <ol id="rows"></ol><p id="bnote" role="status"></p></div></section>
 <footer><small>Unofficial fan quiz. Answers include spoilers.</small></footer>
 <script src="questions.js"></script>
+<script src="pictures.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i);
@@ -151,7 +155,7 @@ const SETS={level:[['0','Padawan (easy)'],['1','Knight (medium)'],['2','Master (
 const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
 const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
 const FILMS={1:'The Phantom Menace',2:'Attack of the Clones',3:'Revenge of the Sith',4:'A New Hope',5:'The Empire Strikes Back',6:'Return of the Jedi',7:'The Force Awakens',8:'The Last Jedi',9:'The Rise of Skywalker',R:'Rogue One',S:'Solo',C:'The Clone Wars (film)',M:'The Mandalorian and Grogu',T:'TV shows',G:'Behind the saga'};
-const GROUPS={all:['Every movie and show','123456789RSCMTG'],movies:['Movies only','123456789RSCMG'],p:['Prequel trilogy','123'],o:['Original trilogy','456'],s:['Sequel trilogy','789'],x:['Spin-off movies','RSCM']};
+const GROUPS={all:['Every movie and show','123456789RSCMTG'],movies:['Movies only','123456789RSCMG'],p:['Prequel trilogy','123'],o:['Original trilogy','456'],s:['Sequel trilogy','789'],x:['Spin-off movies','RSCM'],pic:['Picture round','']};
 const setName=k=>GROUPS[k]?.[0]||FILMS[k]||'';
 const LEVELS={0:'Easy',1:'Medium',2:'Hard',mix:'Mixed'};
 let cfg={level:'mix',film:'all',len:'10',clock:'1',...load('swt-cfg',{})};
@@ -166,8 +170,9 @@ const opt=([v,t])=>`<option value="${v}">${t}</option>`;
 $('film').innerHTML=Object.entries(GROUPS).map(([v,g])=>opt([v,g[0]])).join('')+'<optgroup label="One movie">'+[...'123456789RSCM'].map(k=>opt([k,(k>0?`Episode ${['I','II','III','IV','V','VI','VII','VIII','IX'][k-1]}: `:'')+FILMS[k]])).join('')+'</optgroup><optgroup label="Television">'+opt(['T',FILMS.T])+'</optgroup>';
 if(!setName(cfg.film)||cfg.film==='G')cfg.film='all';
 $('film').value=cfg.film;$('name').value=myName;
+const qid=q=>q[0]+q[2]+(q[8]||'');
 const key=()=>[cfg.level,cfg.film,cfg.len,cfg.clock].join('-');
-const pool=()=>QUESTIONS.filter(q=>(GROUPS[cfg.film]?.[1]||cfg.film).includes(q[0])&&(cfg.level==='mix'||q[1]===+cfg.level));
+const pool=()=>QUESTIONS.filter(q=>(cfg.film==='pic'?q[8]:(GROUPS[cfg.film]?.[1]||cfg.film).includes(q[0]))&&(cfg.level==='mix'||q[1]===+cfg.level));
 const shuffle=a=>{for(let i=a.length;i>1;){const j=Math.random()*i--|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 function setup(){
  // Offer only the lengths that the chosen movie and difficulty can fill.
@@ -191,17 +196,18 @@ function travel(f){
 }
 const mood=m=>{$('bot').className='bot '+m};
 function start(){
- const p=shuffle(pool()).sort((a,b)=>seen.indexOf(a[0]+a[2])-seen.indexOf(b[0]+b[2])).slice(0,+cfg.len);
+ const p=shuffle(pool()).sort((a,b)=>seen.indexOf(qid(a))-seen.indexOf(qid(b))).slice(0,+cfg.len);
  shuffle(p);if(cfg.level==='mix')p.sort((a,b)=>a[1]-b[1]);
- const used=p.map(q=>q[0]+q[2]);seen=seen.filter(t=>!used.includes(t)).concat(used);save('swt-seen',seen);
- G={i:0,pts:0,run:0,top:0,force:true,left:SECS,clock:cfg.clock==='1',cut:[],log:[],qs:p.map(q=>({m:q[0],l:q[1],q:q[2],a:q[3],o:shuffle(q.slice(3,7)),f:q[7]}))};
+ const used=p.map(qid);seen=seen.filter(t=>!used.includes(t)).concat(used);save('swt-seen',seen);
+ G={i:0,pts:0,run:0,top:0,force:true,left:SECS,clock:cfg.clock==='1',cut:[],log:[],qs:p.map(q=>({m:q[0],l:q[1],q:q[2],a:q[3],o:shuffle(q.slice(3,7)),f:q[7],p:q[8]}))};
  mood('');show('play');ask();
 }
 function ask(){
  const q=G.qs[G.i],r=G.log[G.i],answered=!!r;
- $('num').textContent=`Question ${G.i+1} of ${G.qs.length}`;
+ $('num').innerHTML=`<span class="wide">Question </span>${G.i+1} of ${G.qs.length}`;
  $('pts').textContent=G.pts.toLocaleString();
  $('streak').textContent=G.run>1?`${G.run} in a row`:'';
+ const art=PICTURES[q.p];$('qa').className=art?'haspic':'';$('pic').toggleAttribute('hidden',!art);$('pic').innerHTML=art?art[1]:'';$('pic').setAttribute('aria-label',art?art[0]:'');
  $('film-tag').textContent=FILMS[q.m];$('q').textContent=q.q;
  $('opts').innerHTML=q.o.map((o,i)=>{
   const right=answered&&o===q.a,wrong=answered&&o===r.pick&&!right,gone=G.cut.includes(o)&&!right;
@@ -248,7 +254,7 @@ function finish(){
  $('final').textContent=G.pts.toLocaleString();
  $('rank').textContent=p===1?'Perfect game. The Council is speechless.':p>=.8?'Jedi Master':p>=.6?'Jedi Knight':p>=.4?'Padawan':p>=.2?'Youngling':'Lost in the Dune Sea';
  $('line').textContent=`${n} of ${t} correct, longest streak ${G.top}. `+(G.pts>G.old?(G.old?`New best, up from ${G.old.toLocaleString()}.`:'Your first score with these settings.'):`Your best is ${G.old.toLocaleString()}.`);
- $('rev').innerHTML=G.qs.map((q,i)=>{const r=G.log[i];return `<li><h3>${q.q}</h3><p><span class="${r.ok?'y':'n'}">${r.ok?`Correct: ${q.a}.`:`${r.pick===null?'Out of time':'You said '+r.pick}. Answer: ${q.a}.`}</span> ${q.f}</p></li>`}).join('');
+ $('rev').innerHTML=G.qs.map((q,i)=>{const r=G.log[i];return `<li>${PICTURES[q.p]?`<svg viewBox="0 0 320 180" aria-hidden="true">${PICTURES[q.p][1]}</svg>`:''}<h3>${q.q}</h3><p><span class="${r.ok?'y':'n'}">${r.ok?`Correct: ${q.a}.`:`${r.pick===null?'Out of time':'You said '+r.pick}. Answer: ${q.a}.`}</span> ${q.f}</p></li>`}).join('');
  $('save').hidden=!!G.saved;$('saved').textContent=G.saved||'';$('copy').textContent='Copy score';drawBoard();
  $('rank').focus({preventScroll:true});
 }
