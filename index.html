@@ -133,8 +133,8 @@ footer{padding-top:16px!important;text-align:center;padding:0 16px 18px}
   <div class="sum"><div class="score" id="final"></div><div><h2 id="rank" tabindex="-1"></h2><p id="line"></p></div></div>
   <form id="save" class="row"><label for="name">Your name</label><input id="name" maxlength="20" autocomplete="nickname" required><button class="go">Save score</button></form>
   <p id="saved" role="status"></p>
-  <div class="row"><button class="go" id="again" type="button">Play again</button><button class="plain" id="change" type="button">Change settings</button><button class="plain" id="copy" type="button">Copy score</button></div>
-  <details><summary>Review your answers</summary><ol class="rev" id="rev"></ol></details>
+  <div class="row"><button class="go" id="again" type="button">Play again</button><button class="plain" id="change" type="button">Home</button><button class="plain" id="copy" type="button">Copy score</button></div>
+  <details><summary>Review your answers</summary><ol class="rev" id="rev"></ol><button class="plain" id="home2" type="button">Home</button></details>
  </section>
 </main>
 <section id="board" class="band" aria-labelledby="bh"><div>
@@ -252,25 +252,42 @@ function finish(){
  $('save').hidden=!!G.saved;$('saved').textContent=G.saved||'';$('copy').textContent='Copy score';drawBoard();
  $('rank').focus({preventScroll:true});
 }
-function home(){clearInterval(timer);G=null;mood('');travel(0);show('setup');setup()}
+function home(){clearInterval(timer);G=null;mood('');travel(0);show('setup');setup();scrollTo(0,0);$('start').focus({preventScroll:true})}
 $('setup').addEventListener('submit',e=>{e.preventDefault();start()});
 $('opts').addEventListener('click',e=>{const b=e.target.closest('button');if(b&&!b.disabled)answer(G.qs[G.i].o[b.dataset.i])});
 $('force').addEventListener('click',()=>{if(!G.force||G.log[G.i])return;const q=G.qs[G.i];G.force=false;G.cut=shuffle(q.o.filter(o=>o!==q.a)).slice(0,2);ask()});
 $('next').addEventListener('click',next);$('again').addEventListener('click',()=>{start();scrollTo(0,0)});
-$('change').addEventListener('click',home);$('quit').addEventListener('click',home);
+$('change').addEventListener('click',home);$('home2').addEventListener('click',home);$('quit').addEventListener('click',home);
 addEventListener('keydown',e=>{
  if(view!=='play'||e.ctrlKey||e.metaKey||e.altKey)return;
  if(e.repeat&&e.key==='Enter')return e.preventDefault();
  if(/^[1-4]$/.test(e.key)){const b=$('opts').children[e.key-1];if(!b.disabled)b.click()}
 });
 $('stars').innerHTML=Array.from({length:46},(_,i)=>`<circle cx="${i*317%1200}" cy="${i*71%190}" r="${1+i%3*.6}"/>`).join('');
-// Leaderboard: every score is kept on this device; one document per signed-in player, scores/<id>, holds that player's best per game length.
-let shared=null,uid=null,ref=null,canWrite=false,boardErr='';
+// Leaderboard: every score is kept on this device; one document per signed-in account, scores/<id>, holds
+// {players:[{name,best:{<length>:row}}]}: one entry per name typed there, so a family can share an account.
+let shared=null,uid=null,ref=null,canWrite=false,fixed=false,boardErr='';
 const esc=t=>String(t??'').replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
 const what=r=>[LEVELS[r.level],setName(r.film),r.clock?'':'no clock',`${+r.ok||0} of ${+r.len||0} right`].filter(Boolean).join(', ');
+const same=(a,b)=>String(a??'').trim().toLowerCase()===String(b??'').trim().toLowerCase();
+function addScore(players,name,row){
+ let p=players.find(p=>same(p.name,name));if(!p)players.push(p={name,best:{}});
+ const top=p.best[row.len];
+ if(!top||row.pts>top.pts)p.best[row.len]=row;
+ return top&&row.pts<=top.pts?top:null;
+}
+// Returns an editable list of players. Older documents held one name for the whole account, so a new name
+// relabelled earlier scores; this device's own list still knows who made each one, matched by its time stamp.
+function playersOf(d,own){
+ if(Array.isArray(d?.players))return d.players.filter(p=>p&&typeof p==='object').map(p=>({name:p.name,best:{...p.best}}));
+ const out=[];
+ for(const row of Object.values(d?.best||{}))addScore(out,own&&mine.find(m=>m.at===row.at)?.name||d.name,row);
+ if(own)for(const{name,...row}of mine)addScore(out,name,row);
+ return out;
+}
 function drawBoard(){
  const all=shared&&$('tab-all').checked,len=cfg.len;
- const rows=(all?shared.filter(d=>d.best?.[len]).map(d=>({...d.best[len],name:d.name,me:d.id===uid})):mine.filter(r=>r.len===len)).filter(r=>Number.isFinite(r.pts)).sort((a,b)=>b.pts-a.pts).slice(0,10);
+ const rows=(all?shared.filter(p=>p.best[len]).map(p=>({...p.best[len],name:p.name,me:p.own&&same(p.name,myName)})):mine.filter(r=>r.len===len)).filter(r=>Number.isFinite(r.pts)).sort((a,b)=>b.pts-a.pts).slice(0,10);
  $('tabs').hidden=!shared;$('bh').textContent=`Leaderboard, ${len}-question games`;
  $('rows').innerHTML=rows.map((r,i)=>`<li${r.me?' class="me"':''}><b>${i+1}</b><span>${esc(r.name||'Someone')}<small>${esc(what(r))}</small></span><b>${r.pts.toLocaleString()}</b></li>`).join('');
  $('bnote').textContent=boardErr||(rows.length?'':'No scores yet. Finish a game and save yours.')+(all&&!canWrite?' You can see this board, but your own scores save to this device only.':!shared?' These scores stay on this device.':'');
@@ -285,11 +302,10 @@ $('save').addEventListener('submit',async e=>{
  g.saved='Saved on this device.';$('save').hidden=true;$('saved').textContent=ref&&canWrite?'Saving...':g.saved;drawBoard();
  if(ref&&canWrite){
   try{
-   const snap=await ref.get(),d=snap.exists?snap.data():{};
-   const top=d.best?.[g.len],better=!top||g.pts>top.pts;
-   const{name:_,...rest}=row;
-   if(better||d.name!==name)await ref.set({name,best:{...d.best,...(better?{[g.len]:rest}:{})}});
-   g.saved=better?'Saved to the leaderboard.':`Your best of ${top.pts.toLocaleString()} stays on the leaderboard.`;
+   const snap=await ref.get(),players=playersOf(snap.exists?snap.data():null,true);
+   const{name:_,...rest}=row,top=addScore(players,name,rest);
+   await ref.set({players});
+   g.saved=top&&top.at!==rest.at?`${name}'s best of ${top.pts.toLocaleString()} stays on the leaderboard.`:'Saved to the leaderboard.';
   }catch(err){
    if(err?.code==='invalid_argument'){canWrite=false;g.saved='Saved on this device. You do not have permission to add to the shared leaderboard.'}
    else g.saved='Saved on this device. The shared leaderboard could not be reached.';
@@ -297,6 +313,7 @@ $('save').addEventListener('submit',async e=>{
   if(G===g)$('saved').textContent=g.saved;drawBoard();
  }
 });
+$('name').addEventListener('focus',e=>e.target.select());
 $('copy').addEventListener('click',async()=>{
  const n=G.log.filter(r=>r.ok).length;
  try{await navigator.clipboard.writeText(`Star Wars trivia: ${G.pts.toLocaleString()} points, ${n} of ${G.qs.length} right (${LEVELS[G.level]}, ${setName(G.film)}). Can you beat it?`);$('copy').textContent='Copied'}
@@ -310,7 +327,9 @@ $('copy').addEventListener('click',async()=>{
  const late=setTimeout(()=>{if(!shared){boardErr='The shared leaderboard is taking a while to load.';drawBoard()}},10000);
  db.collection('scores').onSnapshot(s=>{
   if(s.metadata.fromCache&&!s.docs.length)return;
-  clearTimeout(late);boardErr='';shared=s.docs.map(d=>({...d.data(),id:d.id}));drawBoard();
+  clearTimeout(late);boardErr='';shared=s.docs.flatMap(d=>playersOf(d.data(),d.id===uid).map(p=>({...p,own:d.id===uid})));drawBoard();
+  const old=s.docs.find(d=>d.id===uid)?.data();
+  if(old&&!old.players&&canWrite&&!fixed&&mine.length&&!s.metadata.fromCache){fixed=true;ref.set({players:playersOf(old,true)}).catch(()=>{})}
  },()=>{clearTimeout(late);shared=null;ref=null;boardErr='The shared leaderboard is not available right now. These scores are from this device.';drawBoard()});
 })().catch(()=>{});
 $('total').textContent=QUESTIONS.length.toLocaleString();
