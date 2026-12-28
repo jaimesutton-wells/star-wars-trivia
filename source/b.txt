@@ -1,0 +1,511 @@
+#7
+0|What is the title of Episode VII?|The Force Awakens|The Last Jedi|The Rise of Skywalker|A New Hope
+0|What does Rey do for a living?|Scavenge parts from wrecks|Farm water|Race pods|Repair speeders for the Hutts
+0|What does BB-8 carry?|Part of a map to Luke|Death Star plans|Leia's diary|A lightsaber
+0|What shape is Kylo Ren's lightsaber hilt and blade?|A cross|A curve|A staff|A whip
+0|Which old ship do Rey and Finn steal on Jakku?|The Millennium Falcon|An X-wing|A sandcrawler|The Tantive IV
+0|Who is Kylo Ren obsessed with living up to?|Darth Vader|Snoke|Darth Maul|Palpatine
+0|What does Kylo Ren keep from his grandfather?|Vader's melted helmet|Vader's glove|Vader's cape|A letter
+0|What does Rey discover she can use?|The Force|A jetpack|Magic crystals|A cloaking device
+0|Who leads the Resistance?|General Leia Organa|Admiral Ackbar|Poe Dameron|Han Solo
+0|What colour is Kylo Ren's lightsaber?|Red|Blue|Green|White
+0|Who does Rey meet in the last scene?|Luke|Han|Yoda|Lando
+0|Who is Han's co-pilot when we meet him again?|Chewbacca|Lando|Finn|Nien Nunb
+0|Which lightsaber calls to Rey?|Luke's old blue one|Vader's red one|Yoda's|Obi-Wan's green one
+0|What has R2-D2 been doing since Luke left?|Sitting in low-power mode|Flying X-wings|Searching for him|Working for Maz
+1|What does Rey tell people she is waiting for on Jakku?|Her family|A ship|Luke|A buyer
+1|What does Finn wear that belongs to Poe?|His jacket|His helmet|His boots|His gloves
+1|What kind of fighter do Finn and Poe escape in?|A TIE fighter|An X-wing|A shuttle|A Y-wing
+1|What tentacled monsters is Han carrying on his freighter?|Rathtars|Rancors|Dianogas|Mynocks
+1|How does Starkiller Base get its power?|By draining a star|From kyber mines|From a volcano|From captured ships
+1|Whose blood marks Finn's helmet at the start?|A fellow stormtrooper's|Poe's|A villager's|His own
+1|What does Rey use to get a stormtrooper to free her?|A mind trick|A bribe|A stun gun|A riddle
+1|Who orders the attack on the village on Jakku?|Kylo Ren|Hux|Snoke|Unkar Plutt
+1|What does Finn claim to be when he meets Rey?|A Resistance fighter|A smuggler|A pilot|A trader
+1|What do Han and Finn threaten Phasma to make her do?|Lower the shields|Free Poe|Open the armoury|Call off Kylo
+1|Where does Finn suggest putting Phasma?|A garbage chute|A cell|An escape pod|A locker
+1|What did Finn work in at Starkiller Base?|Sanitation|Security|Engineering|Medical
+1|What injures Kylo Ren before his forest duel?|Chewbacca's bowcaster|Han's blaster|Finn's punch|An explosion
+1|Who wins the duel in the snow?|Rey|Kylo Ren|Finn|Nobody fights
+1|Which droid holds the rest of the map to Luke?|R2-D2|C-3PO|BB-9E|D-O
+1|How far does Starkiller Base's weapon reach?|Across star systems|Only its own planet|One moon|A few kilometres
+1|What system does Starkiller Base destroy?|Hosnian|Corellian|Hoth|Endor
+1|What does C-3PO have that is different?|A red arm|A silver head|A blue leg|A cape
+1|What weapon does Rey carry on Jakku?|A staff|A bow|A sword|A net
+1|What does Rey refuse to sell Unkar Plutt?|BB-8|Her speeder|The Falcon|Her staff
+1|What does Unkar Plutt pay Rey in?|Food portions|Credits|Water|Spare parts
+1|Who trained Ben Solo as a Jedi?|Luke|Leia|Yoda|Obi-Wan
+1|How old does Maz Kanata claim to be, roughly?|Over a thousand years|A hundred years|Five hundred years|Fifty years
+2|What does Rey live in on Jakku?|A fallen AT-AT|A Star Destroyer|A cave|A shipping crate
+2|Which rival gangs board Han's freighter?|Guavian Death Gang and Kanjiklub|Hutts and Pykes|Crimson Dawn and Black Sun|Zygerrians and Weequays
+2|What group does Kylo Ren lead?|The Knights of Ren|The Inquisitors|The Praetorians|The Sith Eternal
+2|What is the name of Han's freighter?|Eravana|Radiant|Meson Martinet|Outrider
+2|What is the name of the wreck-strewn area where Rey scavenges?|The Graveyard of Ships|The Sinking Sea|The Iron Dunes|The Bone Fields
+2|What does the trooper with a riot baton call Finn?|Traitor|Coward|Rebel|Deserter
+2|What is that trooper's number?|FN-2199|FN-2187|FN-2003|TK-421
+2|What is the main settlement where Rey trades?|Niima Outpost|Tuanul|Cratertown|Anchorhead
+2|What is the name of the village attacked at the start?|Tuanul|Niima|Reestkii|Mos Pelgo
+2|What is the name of Kylo Ren's Star Destroyer?|Finalizer|Supremacy|Executor|Steadfast
+2|What colour is Poe's X-wing, call sign aside?|Black and orange|White and red|Blue and grey|Green
+2|What is Poe's call sign?|Black Leader|Red Leader|Blue Leader|Gold Leader
+2|Which James Bond star made an uncredited cameo as a stormtrooper?|Daniel Craig|Pierce Brosnan|Timothy Dalton|Roger Moore
+2|Who directed the film?|J.J. Abrams|Rian Johnson|George Lucas|Colin Trevorrow
+2|In what year was the film released?|2015|2014|2016|2017
+2|What creature captures BB-8 in a net?|A Teedo|A Jawa|A Tusken|A Rodian
+2|Which Falcon part does Rey proudly tell Han she bypassed?|The compressor|The motivator|The converter|The coupling
+2|What species is Nien Nunb, who flies with the Resistance?|Sullustan|Abednedo|Mon Calamari|Duros
+af0|Rey|Daisy Ridley
+am0|Finn|John Boyega
+am0|Kylo Ren|Adam Driver
+am0|Poe Dameron|Oscar Isaac
+am1|General Hux|Domhnall Gleeson
+af1|Maz Kanata|Lupita Nyong'o
+am2|Snap Wexley|Greg Grunberg
+af2|Leia's envoy Korr Sella|Maisie Richardson-Sellers
+s0|Chewie, we're home.|Han
+s1|That's not how the Force works!|Han
+s1|The garbage will do!|Rey
+s1|I will finish what you started.|Kylo Ren
+s1|It's true. All of it.|Han
+s2|Is there a garbage chute? Trash compactor?|Han
+s2|I can fly anything.|Poe
+s2|If you live long enough, you see the same eyes in different people.|Maz Kanata
+s2|Droid, please!|Finn
+#8
+0|What is the title of Episode VIII?|The Last Jedi|The Force Awakens|Return of the Jedi|The Rise of Skywalker
+0|What does Luke do with the lightsaber Rey hands him?|Tosses it over his shoulder|Lights it|Hugs it|Gives it to Chewbacca
+0|Who kills Snoke?|Kylo Ren|Rey|Luke|Finn
+0|Which old master appears to Luke as a spirit?|Yoda|Obi-Wan|Qui-Gon|Mace Windu
+0|What happens to Luke at the end?|He fades away into the Force|He flies off|He is captured|He joins Kylo
+0|What does Luke believe should happen to the Jedi?|They should end|They should rule|They should hide on Hoth|They should recruit
+0|How do Rey and Kylo Ren talk across space?|Through the Force|By hologram|By letter|Through BB-8
+0|What does Leia use to survive in open space?|The Force|A spacesuit|A jetpack|A pod
+0|What does Rey lift to free the Resistance from the mine?|Rocks|A ship|A door made of ice|A walker
+0|What is the First Order able to do that shocks the Resistance?|Track them through lightspeed|Read minds|Turn invisible|Clone Jedi
+0|What animals do Finn and Rose free?|Fathiers|Tauntauns|Porgs|Banthas
+0|What does Chewbacca try to eat in front of the locals?|A roasted porg|A fish|A fathier|A nun's cake
+0|Who faces the whole First Order alone on Crait?|Luke|Rey|Finn|Leia
+0|What is the ship that Rey uses to reach Luke's island?|The Millennium Falcon|An X-wing|A shuttle|The Ghost
+0|What breaks in half when Rey and Kylo fight over it?|The lightsaber|A throne|A helmet|A staff
+0|What does Snoke tell Kylo Ren to take off?|His mask|His gloves|His cape|His boots
+1|What is Luke's sunken ship seen in the water on his island?|His X-wing|The Falcon|A Y-wing|A skiff
+1|What does Yoda set alight?|The tree holding the Jedi books|Luke's hut|A temple mural|Luke's X-wing
+1|Who actually has the Jedi books?|Rey, on the Falcon|Kylo Ren|Snoke|Nobody
+1|How many lessons does Luke promise Rey?|Three|One|Five|Ten
+1|What does Luke drink straight from a sea creature?|Green milk|Blue milk|Water|Juice
+1|What does Rey see in the dark cave's mirror?|Herself, many times|Her parents|Vader|Snoke
+1|What does Kylo tell Rey about her parents?|They were nobodies who sold her|They were Jedi|They were Sith|They were royalty
+1|What do Rey and Kylo fight together in the throne room?|Snoke's red guards|Stormtroopers|Knights of Ren|Droids
+1|What are Snoke's red guards called?|Praetorian Guards|Royal Guards|Death Troopers|Sith Troopers
+1|What does Finn want to do when Rose finds him?|Leave in an escape pod|Steal a bomber|Send a message|Sleep
+1|What does Rose use on Finn?|A stun prod|A net|A blaster|Handcuffs
+1|Why is Poe demoted?|He disobeyed orders and lost the bombers|He insulted Holdo|He lost BB-8|He crashed his X-wing on purpose
+1|Who demotes Poe?|Leia|Holdo|Ackbar|Connix
+1|What does Poe do to Holdo's command?|Stages a mutiny|Praises it|Ignores it all|Resigns
+1|Who stuns Poe to end it?|Leia|Rose|Holdo|C-3PO
+1|Who betrays Finn and Rose?|DJ|Maz|Holdo|BB-8
+1|Who does Finn beat in a duel aboard the flagship?|Captain Phasma|Hux|DJ|Kylo Ren
+1|Who stops Finn from flying into the cannon?|Rose|Poe|Rey|Leia
+1|How does Luke appear on Crait?|As a projection of himself|In his X-wing|As a ghost|In disguise
+1|What does Luke hand to Leia on Crait?|Han's golden dice|A lightsaber|A map|A letter
+1|What clue shows that Luke isn't really on Crait?|He leaves no red footprints|He has no beard|He cannot speak|He has no shadow
+1|What does the boy in the stable do in the last scene?|Pulls a broom with the Force|Rides a fathier|Lights a sabre|Steals a ring
+1|What happened when Luke briefly thought of killing Ben?|Ben woke and brought the temple down|Ben fled in tears|Leia stopped him|Nothing
+1|What did the Falcon's old R2-D2 play to persuade Luke?|Leia's message to Obi-Wan|A song|Yoda's voice|Han's farewell
+1|Which old Mon Calamari officer dies on the bridge?|Admiral Ackbar|Admiral Raddus|Nien Nunb|Lee-Char
+2|What is the name of the Resistance's main cruiser?|Raddus|Home One|Ninka|Anodyne
+2|What huge First Order ship does Poe attack at the start?|A Dreadnought|A Death Star|A Super Star Destroyer|A battering ram
+2|What is the gun used against the base on Crait called?|A battering ram cannon|A superlaser relay|An ion lance|A kyber drill
+2|What rusty craft do the Resistance fly on Crait?|Ski speeders|Snowspeeders|Skiffs|Sandskimmers
+2|What are the nun-like creatures on Luke's island?|Lanai|Lannik|Ewoks|Loth-nuns
+2|What are the huge sea creatures Luke milks?|Thala-sirens|Fathiers|Opee|Blurrgs
+2|What is the name of the stable boy seen in the last scene?|Temiri Blagg|Arashell|Oniho|Petja
+2|What brooch flower does the Master Codebreaker wear?|A red plom bloom|A white rose|A black lily|A blue orchid
+2|Why are Finn and Rose arrested in the casino?|For parking on the beach|For cheating|For theft|For fighting
+2|Who tells Finn and Rose to look for a codebreaker?|Maz Kanata|Leia|Poe|DJ
+2|What do Rose and her sister each wear half of?|A pendant|A ring|A badge|A belt
+2|Which mining world did Rose come from?|Hays Minor|Crait|Kessel|Cantonica
+2|What is Rose's sister called?|Paige|Jannah|Kaydel|Tallie
+2|Which larger walkers did the First Order bring to Crait?|AT-M6s|AT-ATs only|AT-TEs|AT-RTs
+2|Who directed the film?|Rian Johnson|J.J. Abrams|Gareth Edwards|Ron Howard
+2|In what year was the film released?|2017|2016|2018|2015
+2|What does Poe pretend not to be able to do while stalling Hux?|Hear him|See him|Steer|Remember his name
+2|What does Snoke call Kylo Ren as an insult?|A child in a mask|A clown|A pet|A shadow
+af0|Rose Tico|Kelly Marie Tran
+af1|Vice Admiral Holdo|Laura Dern
+am1|DJ|Benicio del Toro
+af2|Lieutenant Connix|Billie Lourd
+am1|Snoke|Andy Serkis
+am2|the Master Codebreaker|Justin Theroux
+af2|Paige Tico|Veronica Ngo
+s1|Let the past die. Kill it, if you have to.|Kylo Ren
+s1|The greatest teacher, failure is.|Yoda
+s1|Amazing. Every word of what you just said was wrong.|Luke
+s1|See you around, kid.|Luke
+s2|That's how we're gonna win. Not fighting what we hate, saving what we love.|Rose
+s2|Godspeed, rebels.|Vice Admiral Holdo
+s2|I need someone to show me my place in all this.|Rey
+s2|Let's go, chrome dome.|Finn
+s2|Permission to jump in an X-wing and blow something up?|Poe
+#9
+0|What is the title of Episode IX?|The Rise of Skywalker|The Last Jedi|The Force Awakens|Revenge of the Sith
+0|Which villain returns from the dead?|Palpatine|Snoke|Maul|Dooku
+0|Who trains Rey after Luke?|Leia|Yoda|Han|Maz
+0|Who turns back to the light side near the end?|Ben Solo|Hux|Pryde|Snoke
+0|How many lightsabers does Rey use to defeat Palpatine?|Two|One|Three|None
+0|What colour is Rey's own lightsaber at the end?|Yellow|Blue|Green|White
+0|Who is the spy inside the First Order?|Hux|Pryde|Phasma|Kylo Ren
+0|Which old friend flies the Falcon in the last battle?|Lando|Han|Wedge alone|Nien Nunb
+0|Who has his memory wiped to help the mission?|C-3PO|R2-D2|BB-8|D-O
+0|Who gets a medal at last from Maz?|Chewbacca|Finn|R2-D2|Rose
+0|What do Rey and Ben do after he revives her?|They kiss|They fight|They argue|They swap lightsabers
+0|Which dead hero appears to Ben as a memory?|Han|Luke|Padmé|Vader
+0|What animals do Finn and Jannah ride on a Star Destroyer?|Orbaks|Fathiers|Tauntauns|Banthas
+0|Where does Rey bury the lightsabers?|Tatooine|Jakku|Naboo|Endor
+1|What device points the way to the hidden Sith world?|A wayfinder|A holocron|A compass droid|A star chart
+1|Why can't C-3PO translate the dagger aloud?|His programming forbids Sith speech|He doesn't know the language|He is broken|He is scared
+1|What is the Sith inscription written on?|A dagger|A helmet|A ring|A door
+1|Who does Rey think she has killed with lightning?|Chewbacca|Finn|Poe|BB-8
+1|What does Rey heal on Pasaana?|A giant snake|A child|A horse|A droid
+1|Where is the wreck of the second Death Star?|Kef Bir|Endor's forest moon|Yavin 4|Hoth
+1|Who dies reaching out to Ben through the Force?|Leia|Luke|Maz|Lando
+1|What does Ben throw into the sea?|His red lightsaber|His helmet|The wayfinder|The dagger
+1|Where does Rey go to give up after wounding Kylo?|Ahch-To|Jakku|Tatooine|Dagobah
+1|Who catches the lightsaber Rey tries to throw away?|Luke's spirit|Ben|Yoda|A porg
+1|Whose lightsaber does Luke give Rey on the island?|Leia's|Obi-Wan's|Yoda's|Ben's
+1|What does Luke raise from the water?|His X-wing|The Falcon|A temple|A raft
+1|What is Kylo Ren's helmet repaired with?|Red-glowing metal seams|Gold|Beskar plates|Glass
+1|Who did Rey's parents hide her from?|Palpatine|Snoke|Kylo Ren|Unkar Plutt
+1|What was Rey's father?|A failed clone of Palpatine|A Jedi Knight|A stormtrooper|A Sith cultist
+1|What did Jannah and her company use to be?|Stormtroopers|Smugglers|Pilots|Farmers
+1|What does Palpatine want Rey to do?|Kill him and take the throne|Join the Jedi|Kill Ben first|Free the fleet
+1|Who does Rey hear before beating Palpatine?|The voices of past Jedi|Her parents|Han|The Sith
+1|What does Ben do to bring Rey back?|Gives her his life force|Uses a potion|Calls Luke|Uses a machine
+1|What did Poe do before joining the Resistance?|Run spice|Fly races|Farm|Serve the First Order
+1|What is the small nervous cone-headed droid called?|D-O|BB-9E|R4|MSE-6
+1|What does Hux say is his reason for spying?|He wants Kylo Ren to lose|He wants peace|He wants money|He is Leia's friend
+1|What are the red First Order soldiers called?|Sith troopers|Royal troopers|Praetorians|Death troopers
+1|What does everyone answer Lando's call with?|A giant fleet of ordinary people's ships|Silence|A fleet of clones|One ship
+2|What is the name of Palpatine's fleet?|The Final Order|The Last Legion|The Sith Armada|The Eternal Fleet
+2|What are Palpatine's hidden cultists called?|Sith Eternal|Acolytes of the Beyond|Knights of Ren|Night Brothers
+2|Which jungle moon is the Resistance base on?|Ajan Kloss|D'Qar|Yavin 4|Takodana
+2|On which desert planet does Rey see a festival?|Pasaana|Jakku|Jedha|Cantonica
+2|How often is the festival on that planet held?|Every 42 years|Every year|Every 10 years|Every 100 years
+2|What people hold the festival?|Aki-Aki|Lanai|Anzellans|Abednedo
+2|What does Zorii Bliss do on Kijimi?|Leader of a spice-running gang|Droidsmith|Police chief|Priest
+2|What gang did Poe run with?|Spice Runners of Kijimi|Kanjiklub|Guavian Death Gang|Crimson Dawn
+2|Which assassin killed Rey's parents?|Ochi|Zam Wesell|Dengar|Fennec Shand
+2|What was Ochi's ship called?|Bestoon Legacy|Razor Crest|Eravana|Night Buzzard
+2|What is Jannah's old trooper unit?|Company 77|Company 66|Unit 99|Squad 21
+2|What is the Star Destroyer that Pryde commands?|Steadfast|Finalizer|Supremacy|Executor
+2|What new trick does Poe use to flee TIE fighters at the start?|Lightspeed skipping|Cloaking|Towing|Reverse thrust
+2|What does Vader's grandson find on Mustafar at the start?|A wayfinder|A mask|A lightsaber|A map in a droid
+2|Which pilot from the original trilogy has a brief cameo in the Falcon's gun turret?|Wedge Antilles|Hobbie|Tycho|Nien Nunb
+2|Which Endor native is seen at the end with his son?|Wicket|Teebo|Chirpa|Logray
+2|Who directed the film?|J.J. Abrams|Rian Johnson|Colin Trevorrow|Ron Howard
+2|In what year was the film released?|2019|2018|2020|2017
+2|What scavenged snack-like gift do children give Rey on Pasaana?|A necklace|A cake|A mask|A kite
+af1|Jannah|Naomi Ackie
+af1|Zorii Bliss|Keri Russell
+am1|Allegiant General Pryde|Richard E. Grant
+af2|Babu Frik, by voice|Shirley Henderson
+am2|Beaumont Kin|Dominic Monaghan
+af2|Rey's mother|Jodie Comer
+am2|Rey's father|Billy Howle
+s1|I am all the Sith!|Palpatine
+s1|Somehow, Palpatine returned.|Poe
+s1|I'm the spy!|Hux
+s1|Taking one last look, sir, at my friends.|C-3PO
+s2|Confronting fear is the destiny of a Jedi.|Luke
+s2|We had each other. That's how we won.|Lando
+s2|Never underestimate a droid.|Leia
+#R
+0|What happens to the main crew at the end?|They all die|They all retire|They join Luke|They are captured
+0|Which Sith Lord attacks the rebels in the last scenes?|Darth Vader|Darth Maul|Palpatine|Dooku
+0|Which princess receives the plans at the end?|Leia|Breha|Padmé|Satine
+0|What is Jyn's father's job?|Scientist|Pilot|Senator|Smuggler
+0|What is Jyn's crystal necklace made of?|Kyber|Beskar|Glass|Carbonite
+0|What colour are the Death Troopers' suits?|Black|White|Red|Gold
+0|What does the Death Star destroy first on screen here?|Jedha City|Alderaan|Yavin|Hosnian Prime
+0|What does K-2SO used to belong to?|The Empire|The Jedi|The Hutts|The Separatists
+1|What does the squad call itself?|Rogue One|Red Five|Echo Squad|Blue Eleven
+1|Who names the squad on the spot?|Bodhi Rook|Cassian|Jyn|K-2SO
+1|What flaw did Galen Erso build into the Death Star?|A weak reactor module|A bad shield|A slow engine|A false bridge
+1|What was Bodhi Rook's job?|Imperial cargo pilot|Spy|Engineer|Medic
+1|Who raised Jyn after her father was taken?|Saw Gerrera|Cassian Andor|Bail Organa|Baze Malbus
+1|Who takes credit for the Death Star and argues with Tarkin?|Orson Krennic|Galen Erso|Yularen|Motti
+1|Who takes command of the Death Star from Krennic?|Tarkin|Vader|Motti|Veers
+1|On which planet does Galen die?|Eadu|Scarif|Jedha|Lah'mu
+1|How does Galen die?|In a rebel bombing raid|Krennic shoots him|Vader chokes him|In a cave-in
+1|Who had orders to kill Galen but did not shoot?|Cassian|Jyn|Baze|Bodhi
+1|What does Chirrut walk through gunfire to reach?|A master switch|A door|Jyn|A ship
+1|What weapon does Chirrut fight with first on Jedha?|A staff|A sword|A bowcaster|A blaster pistol
+1|What weapon is Baze Malbus known for?|A heavy repeating cannon|Twin pistols|A rifle|A spear
+1|What did Chirrut and Baze guard?|The Temple of the Whills|The Jedi Temple|A palace|A mine
+1|Where does Vader's castle stand?|A lava planet|An ice moon|A swamp|A desert
+1|What does Vader advise Krennic not to do?|Choke on his aspirations|Lie|Be late|Fail Tarkin
+1|What does the planet with the archive have around it?|A shield with one gate|An asteroid belt|A minefield|A ring of stations
+1|How do the rebels break the shield gate?|By ramming one Star Destroyer into another|With a bomb|By hacking it|With an ion cannon
+1|What kind of ship pushes the Star Destroyer?|A Hammerhead corvette|A Mon Calamari cruiser|A Y-wing|A freighter
+1|How do Jyn and Cassian die?|In the blast from the Death Star|Vader kills them|In a crash|Shot by Krennic
+1|Which senator, dressed in white, leads the rebel council?|Mon Mothma|Padmé|Breha|Jyn
+1|What is Galen's pet name for Jyn?|Stardust|Little star|Moonbeam|Sunshine
+1|Which walkers patrol the beaches?|AT-ACTs|AT-TEs|AT-STs only|AT-RTs
+1|Who sacrifices himself holding the vault door?|K-2SO|Baze|Bodhi|Cassian
+1|What does Jyn have to do with the plans' cartridge?|Climb a data tower for it|Dig it up|Buy it|Swim for it
+2|What false name is Jyn using in prison?|Liana Hallik|Kestrel Dawn|Tanith Pontha|Lyra Rand
+2|What is Jyn's mother called?|Lyra|Mera|Shmi|Kleya
+2|What mind-reading creature does Saw use on Bodhi?|Bor Gullet|A tooka|A mairan queen|A dianoga
+2|Which rebel admiral commands at the last battle?|Raddus|Ackbar|Merrick|Dodonna
+2|What is his flagship?|Profundity|Home One|Liberty|Raddus
+2|Which Star Destroyer hangs over Jedha?|Dauntless|Devastator|Persecutor|Chimaera
+2|Which general gives Cassian the secret order about Galen?|Draven|Merrick|Dodonna|Syndulla
+2|Who leads Blue Squadron?|Merrick|Dreis|Vander|Raddus
+2|What does the Empire take from Jedha?|Kyber crystals|Coaxium|Water|Beskar
+2|What new U-shaped troop carrier do the rebels fly?|U-wing|Y-wing|B-wing|V-wing
+2|What black TIEs with long wings appear here?|TIE strikers|TIE defenders|TIE silencers|TIE daggers
+2|What is the archive building on the tropical planet called?|The Citadel|The Vault|The Spire|The Bastion
+2|Which actor's likeness was recreated digitally as Tarkin?|Peter Cushing|Christopher Lee|Alec Guinness|David Prowse
+2|Who performed Tarkin on set?|Guy Henry|Wayne Pygram|Stephen Stanton|Ian McElhinney
+2|What did the film leave out that all saga episodes have?|An opening crawl|Spaceships|Droids|An end credit
+2|Who directed the film?|Gareth Edwards|Ron Howard|Rian Johnson|J.J. Abrams
+2|Who wrote the music?|Michael Giacchino|John Williams|John Powell|Ludwig Göransson
+2|In what year was the film released?|2016|2015|2017|2018
+2|Which two cantina troublemakers bump into Jyn on Jedha?|Ponda Baba and Dr. Evazan|Greedo and Wuher|Figrin D'an and Nalan|Bossk and Dengar
+2|Which ship from Star Wars Rebels can be spotted in the battle?|The Ghost|The Phantom|The Marauder|The Nightbrother
+af0|Jyn Erso|Felicity Jones
+am0|Cassian Andor|Diego Luna
+am1|Orson Krennic|Ben Mendelsohn
+am1|Galen Erso|Mads Mikkelsen
+am1|Chirrut Îmwe|Donnie Yen
+am1|Saw Gerrera|Forest Whitaker
+am2|Baze Malbus|Jiang Wen
+am2|Bodhi Rook|Riz Ahmed
+s1|Congratulations. You are being rescued. Please do not resist.|K-2SO
+s1|Are you kidding me? I'm blind!|Chirrut
+s2|Save the rebellion! Save the dream!|Saw Gerrera
+s2|Your father would have been proud of you.|Cassian
+s2|We stand here amidst my achievement, not yours!|Krennic
+#S
+0|Whose early life does the film show?|Han's|Lando's only|Luke's|Boba Fett's
+0|Which famous ship does Han win at the end?|The Millennium Falcon|The Ghost|Slave I|The Razor Crest
+0|Who does Han win it from?|Lando|Beckett|Jabba|Dryden Vos
+0|How does Han win it?|In a card game|In a race|In a duel|In a raffle
+0|What is Han's childhood sweetheart called?|Qi'ra|Val|Enfys|Leia
+0|Which old villain appears as a hologram near the end?|Maul|Dooku|Vader|Sidious
+0|What is Lando's wardrobe famous for having many of?|Capes|Hats|Boots|Masks
+0|Who shoots first at the end: Han or Beckett?|Han|Beckett|Neither|Both together
+0|What famous run does Han make?|The Kessel Run|The Boonta Run|The Corellian Run|The Hydian Run
+1|Which planet does Han grow up on?|Corellia|Tatooine|Coruscant|Chandrila
+1|How does Han get the name Solo?|A recruiting officer invents it|It is his father's|He picks it|Qi'ra gives it
+1|Why does the officer pick "Solo"?|Han says he has no people|Han flies alone|It is on his jacket|It is a town
+1|What does Han join to get off his planet?|The Imperial forces|The rebels|A circus|The Jedi
+1|What was Han thrown out of?|The flight academy|A guild|A cantina|A temple
+1|Who becomes Han's mentor in crime?|Tobias Beckett|Dryden Vos|Lando|Rio Durant
+1|What do they try to steal from a train?|Coaxium|Spice|Kyber|Gold
+1|On which snowy planet is the train heist?|Vandor|Hoth|Kijimi|Ilum
+1|Which masked raider gets in the way?|Enfys Nest|Zorii Bliss|Boushh|Aurra Sing
+1|What are the raider's followers called?|Cloud-Riders|Dust Devils|Sky Knights|Kanjiklub
+1|What game do Han and Lando play?|Sabacc|Dejarik|Pazaak|Chance cubes
+1|How does Lando cheat?|A card up his sleeve|A marked deck|A spy droid|A mirror
+1|What does L3-37 fight for?|Droid rights|Money|The Empire|Lando's fame
+1|What happens to L3-37 on Kessel?|She is badly shot and her mind goes into the ship|She stays to rule|She is sold|She joins Maul
+1|What is mined on Kessel for the heist?|Raw coaxium|Beskar|Water|Tibanna gas
+1|What huge creature attacks the Falcon near the Maw?|A summa-verminoth|An exogorth|A purrgil|A dianoga
+1|What does Han jettison that leaves the Falcon with its gap at the front?|The escape pod|The cargo bay|The cockpit|The gun turret
+1|Who kills Dryden Vos?|Qi'ra|Han|Beckett|Chewbacca
+1|Who does Beckett take prisoner when he betrays Han?|Chewbacca|Lando|Qi'ra|Enfys Nest
+1|What does Qi'ra do at the end?|Leaves to join Maul|Goes with Han|Joins the rebels|Goes home
+1|What do Enfys Nest and her group turn out to be?|Early rebels|Imperial agents|Hutts|Bounty hunters
+1|How does Han first speak to Chewbacca?|In Shyriiwook|In Huttese|By sign language|Through a droid
+1|How old does Chewbacca say he is?|190|90|250|400
+1|What does Han hang in cockpits for luck?|A pair of golden dice|A medal|A feather|A chain
+1|What is Han's fake thermal detonator really?|A rock|A shell|A spoon|A comlink
+2|What worm-like crime boss rules the Corellian street gang?|Lady Proxima|Lady Valarian|Gorga|Ziro
+2|What is that gang called?|The White Worms|The Broken Horn|The Red Keys|The Mudhorns
+2|On which muddy planet does Han meet Beckett?|Mimban|Vandor|Savareen|Jelucan
+2|Where is the coaxium refined?|Savareen|Kessel|Numidian Prime|Corellia
+2|Which many-armed pilot dies in the train heist?|Rio Durant|Val|Therm|Six Eyes
+2|What is Beckett's partner and love called?|Val|Rio|Enfys|Margo
+2|What is Dryden Vos's yacht called?|First Light|Khetanna|Star Commuter|Halcyon
+2|On which planet does Han finally win the Falcon?|Numidian Prime|Savareen|Vandor|Corellia
+2|Who runs the mines on Kessel?|The Pykes|The Hutts|The Zygerrians|The Trandoshans
+2|What martial art does Qi'ra say Dryden taught her?|Teräs Käsi|Echani|Stava|Shii-Cho
+2|What does Han dream of becoming?|A pilot|A senator|A Jedi|A general
+2|Who took over directing after the first directors left?|Ron Howard|J.J. Abrams|Jon Favreau|Gareth Edwards
+2|Who wrote the score, with a theme by John Williams?|John Powell|Michael Giacchino|Kevin Kiner|Ludwig Göransson
+2|In what year was the film released?|2018|2016|2017|2019
+2|Who does Beckett claim to have killed, by pushing?|Aurra Sing|Zam Wesell|Bossk|Cad Bane
+2|On which planet does Beckett say a gangster is hiring a crew?|Tatooine|Nal Hutta|Naboo|Bespin
+am0|Han|Alden Ehrenreich
+am0|Lando|Donald Glover
+af0|Qi'ra|Emilia Clarke
+am1|Tobias Beckett|Woody Harrelson
+am1|Dryden Vos|Paul Bettany
+af1|L3-37|Phoebe Waller-Bridge
+af1|Val|Thandiwe Newton
+af2|Enfys Nest|Erin Kellyman
+am2|Chewbacca|Joonas Suotamo
+am2|Rio Durant, by voice|Jon Favreau
+s1|I have a really good feeling about this.|Han
+s1|Assume everyone will betray you, and you will never be disappointed.|Beckett
+s2|Everything you've heard about me is true.|Lando
+#C
+0|Is this film animated or live action?|Animated|Live action|Puppets only|Black and white
+0|Whose baby has been kidnapped?|Jabba the Hutt's|Padmé's|Dooku's|Watto's
+0|Which clone captain serves Anakin?|Rex|Cody|Wolffe|Gree
+0|What nickname does Ahsoka give the baby Hutt?|Stinky|Slimy|Blobby|Muffin
+0|Which count is behind the kidnapping?|Dooku|Vos|Grievous|Maul
+0|What droids make up the enemy army?|Battle droids|Protocol droids|Astromechs|Probe droids
+0|Who is Anakin's old master, fighting beside him here?|Obi-Wan|Mace Windu|Plo Koon|Kit Fisto
+0|Which desert planet must the baby be returned to?|Tatooine|Jakku|Geonosis|Jedha
+0|Which astromech droid goes along with Anakin and Ahsoka?|R2-D2|BB-8|R5-D4|Chopper
+0|What colour is Ahsoka's lightsaber?|Green|Blue|Yellow|Red
+1|What is the baby Hutt's name?|Rotta|Ziro|Gardulla|Gorga
+1|On which crystal-studded planet does the film open?|Christophsis|Teth|Kamino|Ryloth
+1|On which jungle planet is the baby held?|Teth|Christophsis|Felucia|Dagobah
+1|Which dark assassin with two red lightsabers works for Dooku?|Asajj Ventress|Aurra Sing|Zam Wesell|Savage Opress
+1|Who is Jabba's uncle in the plot?|Ziro|Rotta|Gorga|Arok
+1|Who sends Ahsoka to Anakin?|Yoda|Mace Windu|Palpatine|Obi-Wan
+1|Who did Anakin assume the new Padawan was for?|Obi-Wan|Mace Windu|Luminara|Nobody
+1|What does the Republic want from the Hutts?|Use of their space routes|Money|Soldiers|Spice
+1|Who does Anakin duel in the desert?|Dooku|Ventress|Grievous|Maul
+1|Who exposes the plot to Jabba?|Padmé|Obi-Wan|Rex|Yoda
+1|Who is wrongly blamed for the kidnapping?|The Jedi|The clones|The Pykes|The Gungans
+1|What does Obi-Wan pretend to do to stall the enemy general?|Surrender and discuss terms|Fall ill|Join him|Offer money
+1|What building is the baby hidden in?|A monastery|A palace|A prison|A factory
+1|What is wrong with the baby Hutt?|He is ill|He is a fake|He can't see|He is invisible
+2|Which Separatist general fights on the first planet?|Whorm Loathsom|Lok Durd|Tambor|Trench
+2|What species is he?|Kerkoiden|Neimoidian|Skakoan|Harch
+2|Which monks built the monastery?|B'omarr|Whills|Dai Bendu|Lanai
+2|Which clone commander fights alongside Obi-Wan?|Cody|Rex|Bly|Fox
+2|What is the name of Jabba's protocol droid here?|TC-70|EV-9D9|8D8|TC-14
+2|What does Anakin carry to fool his opponent into thinking he has the baby?|A loaded backpack|A droid|A hologram|A wrapped blanket
+2|What animated programme did the film launch?|The Clone Wars|Rebels|Resistance|The Bad Batch
+2|Who directed the film?|Dave Filoni|Jon Favreau|George Lucas|Genndy Tartakovsky
+2|Who composed the music?|Kevin Kiner|John Williams|John Powell|Joseph Shirley
+2|In what year was the film released?|2008|2005|2003|2010
+am1|the voice of Anakin|Matt Lanter
+af1|the voice of Ahsoka|Ashley Eckstein
+am2|the voice of Obi-Wan|James Arnold Taylor
+am2|the voice of Captain Rex|Dee Bradley Baker
+af2|the voice of Asajj Ventress|Nika Futterman
+am2|the voice of Ziro the Hutt|Corey Burton
+#M
+0|Who travels with Grogu?|Din Djarin|Boba Fett|Luke|Ahsoka
+0|Who do Din and Grogu work for in this film?|The New Republic|The Empire|The First Order|The Pykes
+0|Which famous crime lord was Rotta's father?|Jabba|Ziro|Gorga|Arok
+0|What does Rotta do in the arena?|Fight as a gladiator|Sell food|Judge races|Sing
+0|What kind of ship is Din given?|A new Razor Crest|An X-wing|A Star Destroyer|A sandcrawler
+0|Which tiny droidsmiths work on the ship?|Anzellans|Jawas|Ugnaughts|Ewoks
+0|Which purple-striped Lasat from Star Wars Rebels appears?|Zeb|Kanan|Chopper|Kallus
+0|Who saves Din after he is poisoned?|Grogu|Rotta|Zeb|Colonel Ward
+0|What is Din teaching Grogu at the end?|To fly the ship|To cook|To swim|To read
+1|What rank does Ward hold?|Colonel|Admiral|Captain|General
+1|Which warlord is Din sent to find?|Commander Coin|Moff Gideon|Captain Pellaeon|Commandant Hux
+1|Who hires Din to fetch Rotta?|The Hutt Twins|Jabba|Bib Fortuna|Janu
+1|How are the Twins related to Jabba?|They are his cousins|They are his parents|They are his children|They are not related
+1|On which moon is Rotta held?|Shakari|Endor|Nar Shaddaa|Narkina 5
+1|Who runs the fighting pit?|Janu|Embo|Hogsbreth|Gatori
+1|What does Rotta want before he will leave?|To earn his own freedom|A ship|His father's palace|Money
+1|Who wins the arena fight between Din and Rotta?|Din, who spares him|Rotta|Neither, both die|Grogu stops it
+1|What is Janu's secret?|He is Commander Coin|He is a Jedi|He is Rotta's uncle|He is a droid
+1|Which bounty hunter captures Din?|Embo|Bossk|Cad Bane|Dengar
+1|On which planet is the Twins' palace?|Nal Hutta|Tatooine|Nevarro|Kessel
+1|What do the Twins take from Din?|His helmet|His ship|His spear|His cape
+1|What giant beast lives in the Twins' pool?|A Dragonsnake|A rancor|A sarlacc|A dianoga
+1|What happens to the Twins?|The beast eats them|They escape|They surrender|Rotta frees them
+1|What does Rotta do in the end?|Joins the New Republic|Takes Jabba's throne|Returns to the pit|Becomes a chef
+1|Which planet is Din and Grogu's home base?|Nevarro|Sorgan|Mandalore|Tython
+2|Who gives Grogu the antidote?|A fisherman called Gatori|An Anzellan|Zeb|Hugo Durant
+2|What is the fry cook's name?|Hugo Durant|Dexter Jettster|Rio Durant|Janu Coin
+2|What species is the fry cook?|Ardennian|Besalisk|Lasat|Anzellan
+2|Who directed the film?|Jon Favreau|Dave Filoni|Rick Famuyiwa|Deborah Chow
+2|Who composed the music?|Ludwig Göransson|John Williams|Kevin Kiner|Michael Giacchino
+2|In which month of 2026 did the film open in US cinemas?|May|December|July|March
+2|What part does C-3PO's actor, Anthony Daniels, voice here?|An air traffic control droid|C-3PO|A cook|An Anzellan
+am0|Din Djarin|Pedro Pascal
+af0|Colonel Ward|Sigourney Weaver
+am1|Rotta, by voice|Jeremy Allen White
+am1|the four-armed fry cook, by voice|Martin Scorsese
+am2|Janu Coin|Jonny Coyne
+am2|Zeb, by voice|Steve Blum
+am2|Hogsbreth|Matthew Willig
+#T
+0|The Mandalorian: what colour is Grogu?|Green|Blue|Brown|Grey
+0|The Mandalorian: what must Din never do in front of others?|Remove his helmet|Eat meat|Fly at night|Speak Basic
+0|The Mandalorian: which Jedi comes for Grogu at the end of season two?|Luke Skywalker|Ahsoka Tano|Obi-Wan Kenobi|Ezra Bridger
+0|The Book of Boba Fett: whose old throne does Boba take over?|Jabba the Hutt's|Palpatine's|Dryden Vos's|Moff Gideon's
+0|Obi-Wan Kenobi: who does Obi-Wan duel twice?|Darth Vader|Darth Maul|Count Dooku|Kylo Ren
+0|Rebels: which young thief becomes a Jedi's student?|Ezra Bridger|Cal Kestis|Zare Leonis|Caleb Dume
+0|Rebels: what is the crew's grumpy orange droid called?|Chopper|R5-D4|Huyang|Gonky
+0|Ahsoka: who was Ahsoka's own master?|Anakin|Obi-Wan|Kanan|Yoda
+0|The Bad Batch: which young girl joins the squad?|Omega|Leia|Sabine|Wim
+0|Andor: which organisation is Cassian drawn into?|The Rebellion|The First Order|The Jedi|The Hutts
+1|The Mandalorian: what does IG-11 do to protect Grogu at the end of season one?|Blows himself up|Runs away|Joins Gideon|Builds a shield
+1|The Mandalorian: which former shock trooper does Din meet on Sorgan?|Cara Dune|Fennec Shand|Bo-Katan Kryze|Koska Reeves
+1|The Mandalorian: what symbol does Din earn for his armour?|A mudhorn|A mythosaur|A rancor|A blurrg
+1|The Mandalorian: which guild leader gives Din the job that leads to Grogu?|Greef Karga|Kuiil|Cobb Vanth|Ran Malk
+1|The Mandalorian: which Ugnaught says "I have spoken"?|Kuiil|Zorg|Karga|Peli
+1|The Mandalorian: who is the armoured marshal of Mos Pelgo?|Cobb Vanth|Boba Fett|Greef Karga|Axe Woves
+1|The Mandalorian: what great beast do they kill near Mos Pelgo?|A krayt dragon|A rancor|A sarlacc|A mudhorn
+1|The Mandalorian: which noble wants to take back Mandalore?|Bo-Katan Kryze|Satine Kryze|Sabine Wren|Ursa Wren
+1|The Mandalorian: which weapon marks the rightful ruler of Mandalore?|The Darksaber|A beskar spear|The Mythosaur Blade|A crystal sword
+1|The Book of Boba Fett: who is Boba's assassin partner?|Fennec Shand|Cara Dune|Aurra Sing|Peli Motto
+1|The Book of Boba Fett: which blue-skinned gunslinger does Boba face?|Cad Bane|Embo|Thrawn|Cobb Vanth
+1|The Book of Boba Fett: which Wookiee bounty hunter appears?|Krrsantan|Chewbacca|Tarfful|Gungi
+1|Obi-Wan Kenobi: what is Reva's title?|Third Sister|Fifth Brother|Grand Inquisitor|Seventh Sister
+1|Obi-Wan Kenobi: what name does Obi-Wan use on Tatooine?|Ben|Owen|Lars|Orson
+1|Rebels: which Mandalorian artist is on the crew?|Sabine Wren|Bo-Katan|Hera|Ketsu Onyo
+1|Rebels: what is Kanan Jarrus's real name?|Caleb Dume|Cal Kestis|Ezra Dume|Depa Billaba
+1|Rebels: which old Sith does Obi-Wan defeat on Tatooine?|Maul|Dooku|Savage Opress|Plagueis
+1|Rebels: which creatures carry Ezra and Thrawn away?|Purrgil|Loth-wolves|Mynocks|Fyrnocks
+1|Ahsoka: which former Jedi does Ray Stevenson play?|Baylan Skoll|Marrok|Huyang|Enoch
+1|Ahsoka: who is Baylan's apprentice?|Shin Hati|Sabine Wren|Reva|Morgan Elsbeth
+1|Andor: which shipyard world is Cassian living on at first?|Ferrix|Ghorman|Lothal|Corellia
+1|Andor: what is the red droid that lives with Cassian's mother?|B2EMO|K-2SO|R5-D4|C1-10P
+1|Andor: which senator secretly funds the rebels?|Mon Mothma|Bail Organa|Padmé Amidala|Tay Kolma
+1|The Bad Batch: which clone stays with the Empire at first?|Crosshair|Hunter|Tech|Wrecker
+1|Skeleton Crew: who plays Jod Na Nawood?|Jude Law|Ewan McGregor|Tim Roth|Nick Frost
+2|Andor: which prisoner leads the breakout but can't swim?|Kino Loy|Melshi|Birnok|Ulaf
+2|Andor: who plays Luthen Rael?|Stellan Skarsgård|Andy Serkis|Ben Mendelsohn|Anton Lesser
+2|Andor: which Imperial security agent hunts Cassian?|Dedra Meero|Vel Sartha|Reva|Iden Versio
+2|Andor: which world is the scene of an Imperial massacre in season two?|Ghorman|Ferrix|Chandrila|Yavin 4
+2|Andor: what is Cassian's birth planet?|Kenari|Fest|Ferrix|Lah'mu
+2|The Acolyte: which twin sets out to kill Jedi?|Mae|Osha|Jecki|Vernestra
+2|The Acolyte: which Jedi Master is played by Lee Jung-jae?|Sol|Kelnacca|Torbin|Yord
+2|The Acolyte: in which era is the show set?|The end of the High Republic|The Old Republic|The Clone Wars|The New Republic
+2|Skeleton Crew: what is the children's ship called?|Onyx Cinder|Razor Crest|Halcyon|Ghost
+2|Skeleton Crew: what is the ship's old droid called?|SM-33|IG-11|AZI-3|HK-87
+2|Ahsoka: on which planet in another galaxy do they find Thrawn?|Peridea|Seatos|Corvus|Lothal
+2|Ahsoka: who voices the droid Huyang?|David Tennant|Alan Tudyk|Taika Waititi|Bill Burr
+2|The Mandalorian: on which planet does Din meet Ahsoka?|Corvus|Tython|Trask|Sorgan
+2|The Mandalorian: on which planet does Grogu sit on a seeing stone?|Tython|Corvus|Nevarro|Morak
+2|The Mandalorian: what creature is said to live beneath Mandalore's mines?|A mythosaur|A krayt dragon|A zillo beast|A purrgil
+2|The Mandalorian: which Jedi is shown rescuing Grogu from Order 66?|Kelleran Beq|Mace Windu|Shaak Ti|Plo Koon
+2|The Mandalorian: who voices IG-11?|Taika Waititi|Alan Tudyk|David Tennant|Jon Favreau
+2|The Clone Wars: which two brothers seize Mandalore with a criminal alliance?|Maul and Savage Opress|Cad Bane and Embo|Pre and Paz Vizsla|Tarre and Pre Vizsla
+2|The Clone Wars: which duchess does Obi-Wan love?|Satine Kryze|Bo-Katan Kryze|Riyo Chuchi|Steela Gerrera
+2|The Clone Wars: which clone uncovers the chips behind the final order?|Fives|Echo|Hardcase|Jesse
+2|The Clone Wars: who frames Ahsoka for the Temple bombing?|Barriss Offee|Asajj Ventress|Letta Turmond|Aurra Sing
+2|The Clone Wars: which Jedi General turns traitor on Umbara?|Pong Krell|Quinlan Vos|Sora Bulq|Eeth Koth
+2|Rebels: what blinds Kanan?|Maul's lightsaber|A bomb|A poison dart|Thrawn's pistol
+2|Rebels: which Imperial agent changes sides?|Kallus|Pryce|Rukh|Konstantine
+2|Resistance: what is the main hero's name?|Kazuda Xiono|Jarek Yeager|Neeku Vozo|Torra Doza
+2|Tales of the Jedi: which two Jedi does the series follow?|Ahsoka and Dooku|Yoda and Yaddle|Mace and Plo|Luminara and Barriss
+#G
+0|Who created Star Wars?|George Lucas|Steven Spielberg|J.J. Abrams|James Cameron
+0|Who composed the main Star Wars theme?|John Williams|Hans Zimmer|Danny Elfman|Howard Shore
+0|How many numbered episodes are in the Skywalker saga?|Nine|Six|Seven|Twelve
+0|Which was the first Star Wars film released?|A New Hope|The Phantom Menace|The Empire Strikes Back|Rogue One
+0|What do Jedi wish each other?|May the Force be with you|Live long and prosper|This is the Way|Good hunting
+0|Which film comes right after A New Hope in the story?|The Empire Strikes Back|Return of the Jedi|Rogue One|The Force Awakens
+1|Which company bought Lucasfilm in 2012?|Disney|Warner Bros.|Sony|Universal
+1|On which date do fans celebrate Star Wars Day?|4 May|25 May|1 April|12 December
+1|Which effects company did George Lucas start for the first film?|Industrial Light & Magic|Weta|Digital Domain|Framestore
+1|Which film ends just before A New Hope begins?|Rogue One|Solo|Revenge of the Sith|The Clone Wars
+1|What crystals power lightsabers?|Kyber|Coaxium|Beskar|Tibanna
+2|Which studio released the original trilogy?|20th Century Fox|Paramount|Universal|Warner Bros.
+2|Which film was the first released without John Williams as its main composer?|The Clone Wars|Rogue One|Solo|The Force Awakens
+2|How many Oscars did the first film win in competition?|Six|Three|Eleven|None
+2|In which year did all six Lucas-era episodes finally exist?|2005|1999|2002|2012

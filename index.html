@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Star Wars trivia game</title>
+<meta name="claude:search" content="A playable Star Wars trivia quiz game with over 1,000 multiple-choice questions on every film and many of the shows. The player picks a difficulty, one movie or all of them, a length and an optional clock, then answers for points and saves a score to a leaderboard. A small one-wheeled droid rolls across a desert at twin sunset as the game progresses. Fan quiz, pub quiz, four-option test.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:wght@400;500;600;700&family=Saira+Extra+Condensed:wght@700&display=swap">
+<style>
+:root{color-scheme:dark;--ground:#3b1427;--deep:#2a0d1c;--sand:#ffdcae;--ink:#2a0d1c;--text:#ffeeda;--soft:#e8b9a4;--teal:#25c9b5;--coral:#ff8a6b}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--ground);color:var(--text);font:500 17px/1.5 Saira,"Segoe UI",sans-serif;overflow-x:clip;display:flex;flex-direction:column}
+[hidden]{display:none!important}
+h1,h2,h3,p{margin:0}
+button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+h2:focus{outline:none}
+.scene{position:relative;height:clamp(210px,40vh,400px);flex:none;overflow:hidden;background:linear-gradient(#d9503f,#f98d55 45%,#ffce85 82%)}
+.scene>svg{position:absolute;inset:0;width:100%;height:100%}
+.dusk{position:absolute;inset:0;background:linear-gradient(#4a1838,#b23a4b 60%,#f07a4e);opacity:0;transition:opacity 1.2s}
+.suns{transition:transform 1.2s ease-in-out}
+.stars{opacity:0;transition:opacity 1.2s}
+.road{position:absolute;inset:auto max(4vw,16px) 0;height:0}
+.bot{position:absolute;bottom:-3px;left:0;width:74px;transition:left 1.1s cubic-bezier(.45,.05,.3,1);z-index:2}
+.bot svg{display:block;width:100%;overflow:visible}
+.home{position:absolute;bottom:-1px;right:-10px;width:170px}
+.wheel{transform-origin:40px 84px;transition:transform 1.1s cubic-bezier(.45,.05,.3,1)}
+.lid{opacity:0}.sad .lid{opacity:1}
+.bot.happy svg{animation:hop .5s 2}.bot.sad .head{transform:translateY(5px) rotate(9deg);transform-origin:40px 40px}
+.head{transition:transform .3s}
+@keyframes hop{50%{transform:translateY(-16px)}}
+main{flex:1 0 auto;width:100%;max-width:1000px;margin:auto;margin-top:0;padding:26px max(4vw,16px) 22px}
+h1{font:700 clamp(40px,7vw,58px)/1 "Saira Extra Condensed",Impact,sans-serif}
+.top{display:flex;justify-content:space-between;align-items:end;gap:8px 28px;flex-wrap:wrap;margin-bottom:20px}
+.top p{color:var(--soft);max-width:44ch}
+fieldset{border:0;padding:0;margin:0 0 16px}
+legend{padding:0;margin-bottom:7px;font-weight:600}
+.pick{display:flex;flex-wrap:wrap;gap:8px}
+.pick label{position:relative;flex:1 1 auto}
+.pick input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.pick span{display:flex;align-items:center;justify-content:center;min-height:46px;padding:6px 16px;background:var(--deep);border-radius:8px;text-align:center;line-height:1.2}
+.pick input:hover+span{background:#5a2239}
+.pick input:checked+span{background:var(--sand);color:var(--ink);font-weight:600}
+.pick input:focus-visible+span{outline:3px solid var(--teal);outline-offset:3px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}
+.go{border:0;background:var(--teal);color:#06302b;font-weight:700;font-size:19px;min-height:54px;padding:8px 30px;border-radius:8px}
+.go:hover{background:#4fe0cd}
+.plain{border:0;background:var(--deep);min-height:46px;padding:6px 18px;border-radius:8px}
+.plain:hover:not(:disabled){background:#5a2239}.plain:disabled{opacity:.45;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center}
+small{font-size:14px;color:var(--soft)}
+.hud{display:flex;gap:6px 22px;align-items:baseline;flex-wrap:wrap;margin-bottom:12px;font-variant-numeric:tabular-nums}
+.hud b{font-weight:700;font-size:20px}.hud .end{margin-left:auto}
+.clock{height:8px;border-radius:4px;background:var(--deep);overflow:hidden;margin-bottom:16px}
+.clock i{display:block;height:100%;background:var(--sand);transform-origin:left}
+.clock.low i{background:var(--coral)}
+.q{font:600 clamp(22px,3.4vw,30px)/1.25 Saira,sans-serif;margin-bottom:18px;text-wrap:balance}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px}
+.opts button{display:flex;align-items:center;gap:12px;text-align:left;border:0;border-radius:8px;background:var(--sand);color:var(--ink);font-weight:600;min-height:58px;padding:10px 14px;line-height:1.25}
+.opts button:hover:enabled{background:#fff0d9}
+.opts kbd{flex:none;font:inherit;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--sand)}
+.opts em{margin-left:auto;font-style:normal;font-weight:500;font-size:14px}
+.opts button:disabled{cursor:default;background:#6b3346;color:#ffe2cf}
+.opts button.gone{opacity:.35}
+.opts button.right{background:var(--teal);color:#06302b}
+.opts button.wrong{background:var(--coral);color:var(--ink)}
+.foot{display:flex;gap:14px 24px;align-items:center;justify-content:space-between;flex-wrap:wrap;min-height:54px}
+.foot p{flex:1 1 300px;max-width:62ch}
+.score{font:700 clamp(64px,13vw,104px)/.9 "Saira Extra Condensed",Impact,sans-serif;font-variant-numeric:tabular-nums}
+.end{display:block}
+.sum{display:grid;grid-template-columns:auto 1fr;gap:10px 36px;align-items:center;margin-bottom:22px}
+.sum h2{font-size:28px;line-height:1.15}
+ol.rev{list-style:none;padding:0;margin:26px 0 0}
+.rev li{padding:13px 0;border-top:1px solid #6b3346}
+.rev p{color:var(--soft)}.rev .y{color:var(--teal)}.rev .n{color:var(--coral)}
+select,#name{font:inherit;color:var(--ink);background:var(--sand);border:0;border-radius:8px;min-height:48px;padding:6px 14px;width:100%}
+fieldset>label{display:block;font-weight:600;margin-bottom:7px}
+#name{width:auto;flex:1 1 180px;max-width:300px}
+#save{margin-bottom:12px}#saved:not(:empty){margin-bottom:16px;color:var(--teal)}
+#film-tag{color:var(--soft);margin-bottom:4px}
+details{margin-top:26px}summary{cursor:pointer;font-weight:600;min-height:44px;padding-top:9px}ol.rev{margin-top:4px}
+.playing #board{display:none}
+.band{background:var(--deep);padding:26px max(4vw,16px)}.band>div{max-width:calc(1000px - 2*max(4vw,16px));margin:auto}.band h2{font-size:24px;line-height:1.2}#tabs{flex-wrap:nowrap}#tabs span{white-space:nowrap}
+.band .pick span{background:var(--ground)}.band .pick input:checked+span{background:var(--sand)}
+#rows{list-style:none;margin:0;padding:0}
+#rows li{display:grid;grid-template-columns:2ch minmax(0,1fr) auto;gap:0 14px;align-items:baseline;padding:10px 0;border-top:1px solid #5a2239;font-variant-numeric:tabular-nums}
+#rows b{font-size:20px}#rows small{display:block}#rows .me{color:var(--teal)}#rows span{overflow-wrap:anywhere}
+#bnote{color:var(--soft);padding-top:8px}
+footer{padding-top:16px!important;text-align:center;padding:0 16px 18px}
+.playing .scene{height:clamp(150px,30vh,320px)}
+@media(max-width:600px){.scene{height:190px}.playing .scene{height:138px}.bot{width:56px}.home{width:120px}main{padding-top:18px}.opts{grid-template-columns:1fr;gap:8px}.opts button{min-height:52px}.two{grid-template-columns:1fr}.pick span{padding:6px 11px}.sum{grid-template-columns:1fr}.go{flex:1 1 auto}}
+@media(prefers-reduced-motion:reduce){*,.bot.happy svg{transition:none!important;animation:none!important}}
+</style></head><body>
+<div class="scene" aria-hidden="true">
+ <div class="dusk" id="dusk"></div>
+ <svg viewBox="0 0 1200 400" preserveAspectRatio="xMidYMax slice">
+  <defs><linearGradient id="m" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#e2704f"/><stop offset="1" stop-color="#c14f4c"/></linearGradient>
+  <linearGradient id="d" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#b54848"/><stop offset="1" stop-color="#86304a"/></linearGradient></defs>
+  <g class="stars" id="stars" fill="#ffe9cf"></g>
+  <g class="suns" id="suns"><circle cx="560" cy="150" r="82" fill="#ffd98f" opacity=".35"/><circle cx="560" cy="150" r="60" fill="#fff3cf"/><circle cx="704" cy="196" r="58" fill="#ff9d5c" opacity=".4"/><circle cx="704" cy="196" r="40" fill="#ffe0a0"/></g>
+  <path d="M0 292 40 286 62 226 150 220 172 256 232 262 250 292 330 298 352 262 372 258 384 298 830 300 846 238 930 230 948 244 962 212 1040 208 1064 280 1200 290V400H0Z" fill="url(#m)"/>
+  <path d="M40 286 62 226 82 225 74 292ZM352 262 360 260 362 298 340 298ZM830 300 846 238 862 236 858 300ZM948 244 962 212 978 211 976 296 950 298Z" fill="#ffb277"/>
+  <path d="M0 330Q170 276 390 322T800 318 1200 300V400H0Z" fill="#cf5f4c"/>
+  <path d="M390 322Q600 350 800 318 660 372 420 400H180Q330 360 390 322Z" fill="#a83f49"/>
+  <path d="M0 372Q260 322 560 368T1200 344V400H0Z" fill="url(#d)"/>
+  <path d="M0 396Q400 380 700 392T1200 388V400H0Z" fill="#3b1427"/>
+ </svg>
+ <div class="road">
+  <svg class="home" viewBox="0 0 170 100"><path d="M112 100V22h5v78zM104 30h21v4h-21zM108 40h13v3h-13z" fill="#6b2a3d"/><path d="M8 100Q10 38 66 38T124 100Z" fill="#f2b27c"/><path d="M66 38Q122 40 124 100H88Q98 60 66 38Z" fill="#b9605a"/><path d="M22 74Q28 48 58 43" stroke="#ffe0b0" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M46 100V76Q46 62 60 62T74 76V100Z" fill="#3b1427"/><path d="M52 100V78Q52 69 60 69T68 78V100Z" fill="#ffcf7a"/><path d="M128 100V82Q130 72 144 72T160 82V100Z" fill="#b9605a"/><path d="M128 100V82Q130 72 144 72L140 100Z" fill="#f2b27c"/></svg>
+  <div class="bot" id="bot"><svg viewBox="0 0 80 104"><ellipse cx="42" cy="102" rx="32" ry="4" fill="#2a0d1c" opacity=".55"/>
+   <g class="wheel" id="wheel"><circle cx="40" cy="84" r="18" fill="#2a0d1c"/><circle cx="40" cy="84" r="11" fill="#e8b9a4"/><path d="M40 73v22M29 84h22" stroke="#2a0d1c" stroke-width="3.5"/><circle cx="40" cy="84" r="4" fill="#25c9b5"/></g>
+   <path d="M17 46h46l-5 34q-18-14-36 0Z" fill="#fff0dc"/><path d="M17 46h12l-1 29-6 5Z" fill="#d79a8a"/><path d="M34 52h23l-1 8H34Z" fill="#25c9b5"/><circle cx="38" cy="66" r="2.5" fill="#d9503f"/><circle cx="47" cy="67" r="2.5" fill="#86304a"/>
+   <g class="head"><path d="M24 18 18 2" stroke="#2a0d1c" stroke-width="3"/><circle cx="18" cy="3" r="3.5" fill="#ff8a6b"/><path d="M12 43V32Q12 14 40 14T68 32V43Z" fill="#25c9b5"/><path d="M12 43V32Q12 18 28 15.500 21 24 22 43Z" fill="#128274"/><path d="M36 18Q54 18 61 27" stroke="#b6fff3" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="50" cy="32" r="10" fill="#2a0d1c"/><circle cx="52" cy="31" r="5.500" fill="#ffdcae"/><circle cx="54" cy="29" r="2" fill="#fff"/><path class="lid" d="M39 32a11 11 0 0 1 22-3Z" fill="#128274"/></g></svg></div>
+ </div>
+</div>
+<main>
+ <form id="setup">
+  <div class="top"><h1>Star Wars trivia</h1><p id="best"></p></div>
+  <fieldset><legend>Difficulty</legend><div class="pick" id="p-level"></div></fieldset>
+  <fieldset><label for="film">Movie</label><select id="film" name="film"></select></fieldset>
+  <div class="two"><fieldset><legend>Questions</legend><div class="pick" id="p-len"></div></fieldset>
+  <fieldset><legend>Clock</legend><div class="pick" id="p-clock"></div></fieldset></div>
+  <div class="row"><button class="go" id="start">Start game</button><small><span id="total"></span> questions in the bank. Harder ones, quick answers and streaks score more.</small></div>
+ </form>
+ <section id="play" hidden>
+  <div class="hud"><span id="num"></span><span>Score <b id="pts">0</b></span><span id="streak"></span><button class="plain end" id="quit" type="button">Quit</button></div>
+  <div class="clock" id="clock"><i id="bar"></i></div>
+  <p id="film-tag"></p>
+  <h2 class="q" id="q" tabindex="-1"></h2>
+  <div class="opts" id="opts"></div>
+  <div class="foot"><p id="fact" role="status"></p><button class="plain" id="force" type="button">Use the Force: remove two</button><button class="go" id="next" type="button" hidden>Next question</button></div>
+ </section>
+ <section id="done" hidden>
+  <div class="sum"><div class="score" id="final"></div><div><h2 id="rank" tabindex="-1"></h2><p id="line"></p></div></div>
+  <form id="save" class="row"><label for="name">Your name</label><input id="name" maxlength="20" autocomplete="nickname" required><button class="go">Save score</button></form>
+  <p id="saved" role="status"></p>
+  <div class="row"><button class="go" id="again" type="button">Play again</button><button class="plain" id="change" type="button">Change settings</button><button class="plain" id="copy" type="button">Copy score</button></div>
+  <details><summary>Review your answers</summary><ol class="rev" id="rev"></ol></details>
+ </section>
+</main>
+<section id="board" class="band" aria-labelledby="bh"><div>
+ <div class="hud"><h2 id="bh">Leaderboard</h2><div class="pick end" id="tabs" hidden><label><input type="radio" name="tab" id="tab-all" value="all" checked><span>Everyone</span></label><label><input type="radio" name="tab" id="tab-me" value="me"><span>This device</span></label></div></div>
+ <ol id="rows"></ol><p id="bnote" role="status"></p></div></section>
+<footer><small>Unofficial fan quiz. Answers include spoilers.</small></footer>
+<script src="questions.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i);
+const SECS=20,BASE=[100,150,200];
+const SETS={level:[['0','Padawan (easy)'],['1','Knight (medium)'],['2','Master (hard)'],['mix','Mixed']],
+ len:[['10','10'],['20','20'],['50','50']],clock:[['1','20 seconds each'],['0','No clock']]};
+const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
+const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+const FILMS={1:'The Phantom Menace',2:'Attack of the Clones',3:'Revenge of the Sith',4:'A New Hope',5:'The Empire Strikes Back',6:'Return of the Jedi',7:'The Force Awakens',8:'The Last Jedi',9:'The Rise of Skywalker',R:'Rogue One',S:'Solo',C:'The Clone Wars (film)',M:'The Mandalorian and Grogu',T:'TV shows',G:'Behind the saga'};
+const GROUPS={all:['Every movie and show','123456789RSCMTG'],movies:['Movies only','123456789RSCMG'],p:['Prequel trilogy','123'],o:['Original trilogy','456'],s:['Sequel trilogy','789'],x:['Spin-off movies','RSCM']};
+const setName=k=>GROUPS[k]?.[0]||FILMS[k]||'';
+const LEVELS={0:'Easy',1:'Medium',2:'Hard',mix:'Mixed'};
+let cfg={level:'mix',film:'all',len:'10',clock:'1',...load('swt-cfg',{})};
+let best=load('swt-best',{}),seen=load('swt-seen',[]);
+let mine=load('swt-local',[]),myName=load('swt-name','');
+let G=null,view='setup',timer=0,last=0;
+for(const k in SETS){
+ if(!SETS[k].some(o=>o[0]===cfg[k]))cfg[k]=SETS[k][0][0];
+ $('p-'+k).innerHTML=SETS[k].map(([v,t])=>`<label><input type="radio" name="${k}" id="${k}-${v}" value="${v}"${cfg[k]===v?' checked':''}><span>${t}</span></label>`).join('');
+}
+const opt=([v,t])=>`<option value="${v}">${t}</option>`;
+$('film').innerHTML=Object.entries(GROUPS).map(([v,g])=>opt([v,g[0]])).join('')+'<optgroup label="One movie">'+[...'123456789RSCM'].map(k=>opt([k,(k>0?`Episode ${['I','II','III','IV','V','VI','VII','VIII','IX'][k-1]}: `:'')+FILMS[k]])).join('')+'</optgroup><optgroup label="Television">'+opt(['T',FILMS.T])+'</optgroup>';
+if(!setName(cfg.film)||cfg.film==='G')cfg.film='all';
+$('film').value=cfg.film;$('name').value=myName;
+const key=()=>[cfg.level,cfg.film,cfg.len,cfg.clock].join('-');
+const pool=()=>QUESTIONS.filter(q=>(GROUPS[cfg.film]?.[1]||cfg.film).includes(q[0])&&(cfg.level==='mix'||q[1]===+cfg.level));
+const shuffle=a=>{for(let i=a.length;i>1;){const j=Math.random()*i--|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+function setup(){
+ // Offer only the lengths that the chosen movie and difficulty can fill.
+ const n=pool().length;
+ for(const[v]of SETS.len)$('len-'+v).parentElement.hidden=+v>n;
+ if(+cfg.len>n){cfg.len=n>=20?'20':'10';$('len-'+cfg.len).checked=true}
+ drawBoard();
+ const b=best[key()];
+ $('best').textContent=b?`Your best with these settings: ${b.toLocaleString()} points`:'No score yet with these settings. Get the droid home before the suns go down.';
+}
+$('setup').addEventListener('change',e=>{cfg[e.target.name]=e.target.value;save('swt-cfg',cfg);setup()});
+function show(v){
+ view=v;document.body.classList.toggle('playing',v==='play');
+ for(const s of['setup','play','done'])$(s).hidden=s!==v;
+}
+function travel(f){
+ $('bot').style.left=`calc((100% - ${innerWidth<=600?150:215}px)*${f})`;
+ $('wheel').style.transform=`rotate(${f*1440}deg)`;
+ $('suns').style.transform=`translateY(${f*170}px)`;
+ $('dusk').style.opacity=f*.95;$('stars').style.opacity=Math.max(0,f-.45)*1.7;
+}
+const mood=m=>{$('bot').className='bot '+m};
+function start(){
+ const p=shuffle(pool()).sort((a,b)=>seen.indexOf(a[0]+a[2])-seen.indexOf(b[0]+b[2])).slice(0,+cfg.len);
+ shuffle(p);if(cfg.level==='mix')p.sort((a,b)=>a[1]-b[1]);
+ const used=p.map(q=>q[0]+q[2]);seen=seen.filter(t=>!used.includes(t)).concat(used);save('swt-seen',seen);
+ G={i:0,pts:0,run:0,top:0,force:true,left:SECS,clock:cfg.clock==='1',cut:[],log:[],qs:p.map(q=>({m:q[0],l:q[1],q:q[2],a:q[3],o:shuffle(q.slice(3,7)),f:q[7]}))};
+ mood('');show('play');ask();
+}
+function ask(){
+ const q=G.qs[G.i],r=G.log[G.i],answered=!!r;
+ $('num').textContent=`Question ${G.i+1} of ${G.qs.length}`;
+ $('pts').textContent=G.pts.toLocaleString();
+ $('streak').textContent=G.run>1?`${G.run} in a row`:'';
+ $('film-tag').textContent=FILMS[q.m];$('q').textContent=q.q;
+ $('opts').innerHTML=q.o.map((o,i)=>{
+  const right=answered&&o===q.a,wrong=answered&&o===r.pick&&!right,gone=G.cut.includes(o)&&!right;
+  return `<button type="button" data-i="${i}" class="${right?'right':wrong?'wrong':gone?'gone':''}"${answered||gone?' disabled':''}><kbd>${i+1}</kbd>${o}${right?'<em>Correct answer</em>':wrong?'<em>Your answer</em>':''}</button>`}).join('');
+ $('clock').hidden=!G.clock;$('force').hidden=answered||!G.force;$('next').hidden=!answered;
+ $('fact').textContent=answered?`${r.ok?`Correct, ${r.got} points.`:r.pick===null?"Time's up.":'Not this time.'} ${r.ok?'':`Answer: ${q.a}. `}${q.f}`:'';
+ $('next').textContent=G.i+1<G.qs.length?'Next question':'See your score';
+ travel((G.i+(answered?1:0))/G.qs.length);
+ clearInterval(timer);paint();
+ if(!answered&&G.clock){last=performance.now();timer=setInterval(tick,100)}
+ (answered?$('next'):$('q')).focus({preventScroll:true});
+}
+function paint(){$('bar').style.transform=`scaleX(${Math.max(0,G.left/SECS)})`;$('clock').classList.toggle('low',G.left<6)}
+function tick(){
+ const now=performance.now();
+ if(!document.hidden)G.left-=Math.min(1,(now-last)/1000);
+ last=now;paint();if(G.left<=0)answer(null);
+}
+function answer(pick){
+ if(!G||G.log[G.i])return;
+ const q=G.qs[G.i],ok=pick===q.a;let got=0;
+ if(ok){
+  G.run++;G.top=Math.max(G.top,G.run);
+  got=BASE[q.l]+Math.min(4,G.run-1)*25+(G.clock?Math.round(Math.max(0,G.left)/SECS*50):0);
+  if(G.cut.length)got=Math.round(got/2);
+  G.pts+=got;
+ }else G.run=0;
+ G.log[G.i]={pick,ok,got};mood(ok?'happy':'sad');ask();
+}
+function next(){
+ if(!G||!G.log[G.i])return;
+ mood('');
+ if(++G.i<G.qs.length){G.left=SECS;G.cut=[];ask();scrollTo(0,0)}
+ else{
+  G.key=key();G.len=cfg.len;G.film=cfg.film;G.level=cfg.level;G.old=best[G.key]||0;
+  if(G.pts>G.old){best[G.key]=G.pts;save('swt-best',best)}
+  finish();scrollTo(0,0);
+ }
+}
+function finish(){
+ clearInterval(timer);show('done');travel(1);
+ const n=G.log.filter(r=>r.ok).length,t=G.qs.length,p=n/t;
+ mood(p>=.5?'happy':'sad');
+ $('final').textContent=G.pts.toLocaleString();
+ $('rank').textContent=p===1?'Perfect game. The Council is speechless.':p>=.8?'Jedi Master':p>=.6?'Jedi Knight':p>=.4?'Padawan':p>=.2?'Youngling':'Lost in the Dune Sea';
+ $('line').textContent=`${n} of ${t} correct, longest streak ${G.top}. `+(G.pts>G.old?(G.old?`New best, up from ${G.old.toLocaleString()}.`:'Your first score with these settings.'):`Your best is ${G.old.toLocaleString()}.`);
+ $('rev').innerHTML=G.qs.map((q,i)=>{const r=G.log[i];return `<li><h3>${q.q}</h3><p><span class="${r.ok?'y':'n'}">${r.ok?`Correct: ${q.a}.`:`${r.pick===null?'Out of time':'You said '+r.pick}. Answer: ${q.a}.`}</span> ${q.f}</p></li>`}).join('');
+ $('save').hidden=!!G.saved;$('saved').textContent=G.saved||'';$('copy').textContent='Copy score';drawBoard();
+ $('rank').focus({preventScroll:true});
+}
+function home(){clearInterval(timer);G=null;mood('');travel(0);show('setup');setup()}
+$('setup').addEventListener('submit',e=>{e.preventDefault();start()});
+$('opts').addEventListener('click',e=>{const b=e.target.closest('button');if(b&&!b.disabled)answer(G.qs[G.i].o[b.dataset.i])});
+$('force').addEventListener('click',()=>{if(!G.force||G.log[G.i])return;const q=G.qs[G.i];G.force=false;G.cut=shuffle(q.o.filter(o=>o!==q.a)).slice(0,2);ask()});
+$('next').addEventListener('click',next);$('again').addEventListener('click',()=>{start();scrollTo(0,0)});
+$('change').addEventListener('click',home);$('quit').addEventListener('click',home);
+addEventListener('keydown',e=>{
+ if(view!=='play'||e.ctrlKey||e.metaKey||e.altKey)return;
+ if(e.repeat&&e.key==='Enter')return e.preventDefault();
+ if(/^[1-4]$/.test(e.key)){const b=$('opts').children[e.key-1];if(!b.disabled)b.click()}
+});
+$('stars').innerHTML=Array.from({length:46},(_,i)=>`<circle cx="${i*317%1200}" cy="${i*71%190}" r="${1+i%3*.6}"/>`).join('');
+// Leaderboard: every score is kept on this device; one document per signed-in player, scores/<id>, holds that player's best per game length.
+let shared=null,uid=null,ref=null,canWrite=false,boardErr='';
+const esc=t=>String(t??'').replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
+const what=r=>[LEVELS[r.level],setName(r.film),r.clock?'':'no clock',`${+r.ok||0} of ${+r.len||0} right`].filter(Boolean).join(', ');
+function drawBoard(){
+ const all=shared&&$('tab-all').checked,len=cfg.len;
+ const rows=(all?shared.filter(d=>d.best?.[len]).map(d=>({...d.best[len],name:d.name,me:d.id===uid})):mine.filter(r=>r.len===len)).filter(r=>Number.isFinite(r.pts)).sort((a,b)=>b.pts-a.pts).slice(0,10);
+ $('tabs').hidden=!shared;$('bh').textContent=`Leaderboard, ${len}-question games`;
+ $('rows').innerHTML=rows.map((r,i)=>`<li${r.me?' class="me"':''}><b>${i+1}</b><span>${esc(r.name||'Someone')}<small>${esc(what(r))}</small></span><b>${r.pts.toLocaleString()}</b></li>`).join('');
+ $('bnote').textContent=boardErr||(rows.length?'':'No scores yet. Finish a game and save yours.')+(all&&!canWrite?' You can see this board, but your own scores save to this device only.':!shared?' These scores stay on this device.':'');
+}
+$('tabs').addEventListener('change',drawBoard);
+$('save').addEventListener('submit',async e=>{
+ e.preventDefault();const name=$('name').value.trim().slice(0,20);if(!name||!G||G.saved)return;
+ const g=G;save('swt-name',myName=name);
+ const row={name,pts:g.pts,ok:g.log.filter(r=>r.ok).length,len:g.len,level:g.level,film:g.film,clock:g.clock,at:new Date().toISOString()};
+ mine=mine.concat(row).sort((a,b)=>b.pts-a.pts);
+ mine=mine.filter(r=>mine.filter(x=>x.len===r.len).indexOf(r)<10);save('swt-local',mine);
+ g.saved='Saved on this device.';$('save').hidden=true;$('saved').textContent=ref&&canWrite?'Saving...':g.saved;drawBoard();
+ if(ref&&canWrite){
+  try{
+   const snap=await ref.get(),d=snap.exists?snap.data():{};
+   const top=d.best?.[g.len],better=!top||g.pts>top.pts;
+   const{name:_,...rest}=row;
+   if(better||d.name!==name)await ref.set({name,best:{...d.best,...(better?{[g.len]:rest}:{})}});
+   g.saved=better?'Saved to the leaderboard.':`Your best of ${top.pts.toLocaleString()} stays on the leaderboard.`;
+  }catch(err){
+   if(err?.code==='invalid_argument'){canWrite=false;g.saved='Saved on this device. You do not have permission to add to the shared leaderboard.'}
+   else g.saved='Saved on this device. The shared leaderboard could not be reached.';
+  }
+  if(G===g)$('saved').textContent=g.saved;drawBoard();
+ }
+});
+$('copy').addEventListener('click',async()=>{
+ const n=G.log.filter(r=>r.ok).length;
+ try{await navigator.clipboard.writeText(`Star Wars trivia: ${G.pts.toLocaleString()} points, ${n} of ${G.qs.length} right (${LEVELS[G.level]}, ${setName(G.film)}). Can you beat it?`);$('copy').textContent='Copied'}
+ catch{$('copy').textContent='Copy was blocked'}
+});
+(async()=>{
+ const[db,user]=await Promise.all([window.claude?.use?.('db'),window.claude?.use?.('user')]);
+ if(!db)return;
+ uid=await user?.id()||null;
+ if(uid){ref=db.doc('scores/'+uid);canWrite=await user.can('data.write')!==false}
+ const late=setTimeout(()=>{if(!shared){boardErr='The shared leaderboard is taking a while to load.';drawBoard()}},10000);
+ db.collection('scores').onSnapshot(s=>{
+  if(s.metadata.fromCache&&!s.docs.length)return;
+  clearTimeout(late);boardErr='';shared=s.docs.map(d=>({...d.data(),id:d.id}));drawBoard();
+ },()=>{clearTimeout(late);shared=null;ref=null;boardErr='The shared leaderboard is not available right now. These scores are from this device.';drawBoard()});
+})().catch(()=>{});
+$('total').textContent=QUESTIONS.length.toLocaleString();
+const hot=window.claude?.hot;
+function boot(d){
+ if(d?.G){G=d.G;cfg={...cfg,...d.cfg};for(const k in SETS){const b=$(k+'-'+cfg[k]);if(b)b.checked=true;else{cfg[k]=SETS[k][0][0];$(k+'-'+cfg[k]).checked=true}}$('film').value=cfg.film;setup();d.view==='done'?finish():(show('play'),ask())}
+ else{setup();travel(0)}
+}
+hot?.snapshot?.(()=>({G,cfg,view}));
+hot?.ready?hot.ready(boot):boot(hot?.data??{});
+}
+</script></body></html>
